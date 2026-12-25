@@ -1,0 +1,3 @@
+/* CappySlides – własny kolor aplikacji, nakładany na wspólne układy. Kontrast tekstu co najmniej 4,5:1. © 2026 CappySoft.pl, licencja MIT */
+:root{--ac:#9a3412;--on:#ffffff;--za:#ffedd5;--bg:#fbf7f3;--pn:#ffffff;--tx:#2a1f18;--mu:#6b5647;--ln:#e6d8cb;--sl:#efe5dc;--hv:#f8ece1;--er:#b3201f;--ko:#8f7664;--tlo:#fbeee2;--rab:#ecd2bb;--woda:#fbe0c8;--woda2:#f3bd8e;--sel:#9a34121a;--slup:#f3bd8e99}
+:root[data-motyw=ciemny]{--ac:#fb923c;--on:#331300;--za:#4d2a12;--bg:#1c1713;--pn:#26201b;--tx:#f6ede6;--mu:#cbb9ab;--ln:#4a3d33;--sl:#352c25;--hv:#3a2e25;--er:#ff9a94;--ko:#9c8776;--tlo:#17120e;--rab:#4a3a2e;--woda:#3d2514;--woda2:#6d4120;--sel:#fb923c1c;--slup:#6d412099}
