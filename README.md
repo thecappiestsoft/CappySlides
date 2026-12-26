@@ -1,5 +1,7 @@
 # CappySlides
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappySlides na CappySoft.pl](https://cappysoft.pl/2026/12/26/cappyslides/)
+
 Prezentacje na lekcję: otwierasz `index.html` albo jeden plik `dist/CappySlides.html` i pracujesz bez instalacji, konta i internetu. Część serii CappyOffice.
 
 **Aplikacja:** https://app.cappysoft.pl/CappySlides/ · **Cały zbiór:** https://app.cappysoft.pl/CappyOffice/
