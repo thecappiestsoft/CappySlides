@@ -2,7 +2,7 @@
 
 Prezentacje na lekcję: otwierasz `index.html` albo jeden plik `dist/CappySlides.html` i pracujesz bez instalacji, konta i internetu. Część serii CappyOffice.
 
-**Stan: nieopublikowane.** Wersja robocza, zapisana tylko lokalnie.
+**Aplikacja:** https://app.cappysoft.pl/CappySlides/ · **Cały zbiór:** https://app.cappysoft.pl/CappyOffice/
 
 ## Co potrafi
 
@@ -24,6 +24,6 @@ Pliki wspólne z innymi aplikacjami (`uklady`, `rama`, `tekst`, `paczka`, `ikony
 
 ## In English
 
-Offline slide editor for lessons: no install, no account. Reads and writes PPTX, presenter view, accessibility checks. Not published yet; PPTX files were not tested in real PowerPoint.
+Offline slide editor for lessons: no install, no account. Reads and writes PPTX, presenter view, accessibility checks. PPTX files were not tested in real PowerPoint.
 
 Licencja / licence: MIT. © 2026 [CappySoft.pl](https://cappysoft.pl)
